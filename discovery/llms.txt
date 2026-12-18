@@ -65,8 +65,9 @@ depends only on where it runs and whether that process holds a wallet seed:
   through Boltz swaps, not a native DePix Lightning rail), gift cards,
   guardrails, recovery and diagnostics — plus 7 agent-local tools
   (register_account, agent_status, verify_domain, configure_depix_rail,
-  activate_key) that self-onboard the account on this machine, toggle its DePix
-  direct rail and switch it to live.
+  activate_key, create_key, revoke_key) that self-onboard the account on this
+  machine, toggle its DePix direct rail, switch it to live and mint or revoke
+  its keys.
   Env: `DEPIX_API_KEY` (gateway tools),
   `DEPIX_WALLET_PASSPHRASE` (wallet tools), `DEPIX_WALLET_DIR` (optional).
   Without a configured wallet those tools stay listed and return a typed
@@ -114,3 +115,6 @@ the start-here guide for agents — routing table, units and examples.
 - [Full documentation in one file](https://depixapp.com/llms-full.txt): llms.txt plus the entire Markdown API reference inline
 - [BTCPay Server plugin](https://depixapp.com/btcpay/en/): accept DePix in BTCPay
 - [Blog](https://depixapp.com/blog): product updates (Portuguese; English at /blog/en/)
+- [Video tutorials hub (PT-BR, 37 guides)](https://depixapp.com/tutoriais/): 1-minute practical tutorials covering Pix deposits/withdrawals, Bitcoin/USDt swaps, crypto cards (`/tutoriais/cartoes-cripto/`), gift cards & mobile top-ups (`/tutoriais/gift-cards/`), merchant storefront (`/tutoriais/verificar-negocio/`), Split Payment (`/tutoriais/split-payment/`), REST API/Webhooks (`/tutoriais/api-rest-webhooks/`), and AI agents MCP/SDK (`/tutoriais/agentes-ia-mcp/`, `/tutoriais/mcp-local-sdk/`)
+- [Video Sitemap](https://depixapp.com/video-sitemap.xml): XML index of all 37 video tutorial pages
+- [YouTube channel](https://www.youtube.com/@depixapp): official DePix App video tutorials in Portuguese
